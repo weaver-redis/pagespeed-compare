@@ -5,28 +5,28 @@
   "accessibility": 96,
   "bestPractices": 74,
   "seo": 85,
-  "timestamp": "2026-11-28T16:37:38.454Z",
+  "timestamp": "2026-11-29T16:43:08.736Z",
   "rawResults": [
     {
       "performance": 29,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-11-28T16:36:44.605Z"
+      "timestamp": "2026-11-29T16:42:18.383Z"
+    },
+    {
+      "performance": 30,
+      "accessibility": 96,
+      "bestPractices": 74,
+      "seo": 85,
+      "timestamp": "2026-11-29T16:42:43.354Z"
     },
     {
       "performance": 29,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-11-28T16:37:11.733Z"
-    },
-    {
-      "performance": 29,
-      "accessibility": 96,
-      "bestPractices": 74,
-      "seo": 85,
-      "timestamp": "2026-11-28T16:37:38.454Z"
+      "timestamp": "2026-11-29T16:43:08.736Z"
     }
   ]
 }
