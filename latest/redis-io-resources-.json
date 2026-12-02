@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/resources/",
   "runs": 3,
-  "performance": 39,
+  "performance": 49,
   "accessibility": 96,
   "bestPractices": 74,
   "seo": 85,
-  "timestamp": "2026-11-30T20:55:41.675Z",
+  "timestamp": "2026-12-02T05:30:32.133Z",
   "rawResults": [
     {
-      "performance": 39,
+      "performance": 49,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-11-30T20:55:04.858Z"
+      "timestamp": "2026-12-02T05:29:53.075Z"
     },
     {
-      "performance": 39,
+      "performance": 49,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-11-30T20:55:23.252Z"
+      "timestamp": "2026-12-02T05:30:12.633Z"
     },
     {
-      "performance": 40,
+      "performance": 48,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-11-30T20:55:41.675Z"
+      "timestamp": "2026-12-02T05:30:32.133Z"
     }
   ]
 }
