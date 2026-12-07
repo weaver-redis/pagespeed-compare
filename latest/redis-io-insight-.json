@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/insight/",
   "runs": 3,
-  "performance": 44,
+  "performance": 46,
   "accessibility": 99,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-06T16:53:56.289Z",
+  "timestamp": "2026-12-07T21:28:39.008Z",
   "rawResults": [
     {
-      "performance": 44,
+      "performance": 46,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-06T16:53:12.836Z"
+      "timestamp": "2026-12-07T21:27:56.130Z"
     },
     {
-      "performance": 44,
+      "performance": 46,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-06T16:53:34.826Z"
+      "timestamp": "2026-12-07T21:28:17.698Z"
     },
     {
-      "performance": 44,
+      "performance": 47,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-06T16:53:56.289Z"
+      "timestamp": "2026-12-07T21:28:39.008Z"
     }
   ]
 }
