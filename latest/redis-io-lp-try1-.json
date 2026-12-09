@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/lp/try1/",
   "runs": 3,
-  "performance": 40,
+  "performance": 45,
   "accessibility": 99,
   "bestPractices": 74,
   "seo": 85,
-  "timestamp": "2026-12-08T20:08:34.200Z",
+  "timestamp": "2026-12-09T23:09:08.166Z",
   "rawResults": [
     {
-      "performance": 39,
+      "performance": 43,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-08T20:07:49.399Z"
+      "timestamp": "2026-12-09T23:08:29.162Z"
     },
     {
-      "performance": 40,
+      "performance": 49,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-08T20:08:11.750Z"
+      "timestamp": "2026-12-09T23:08:48.603Z"
     },
     {
-      "performance": 42,
+      "performance": 43,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-08T20:08:34.200Z"
+      "timestamp": "2026-12-09T23:09:08.166Z"
     }
   ]
 }
