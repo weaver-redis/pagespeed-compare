@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/cloud/",
   "runs": 3,
-  "performance": 50,
+  "performance": 47,
   "accessibility": 99,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-09T23:05:19.097Z",
+  "timestamp": "2026-12-11T01:06:38.261Z",
   "rawResults": [
     {
-      "performance": 49,
+      "performance": 47,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-09T23:04:40.854Z"
+      "timestamp": "2026-12-11T01:05:54.491Z"
     },
     {
-      "performance": 53,
+      "performance": 46,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-09T23:04:59.897Z"
+      "timestamp": "2026-12-11T01:06:16.226Z"
     },
     {
-      "performance": 49,
+      "performance": 47,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-09T23:05:19.097Z"
+      "timestamp": "2026-12-11T01:06:38.261Z"
     }
   ]
 }
