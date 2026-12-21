@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/meeting/",
   "runs": 3,
-  "performance": 42,
+  "performance": 44,
   "accessibility": 99,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-20T14:05:35.331Z",
+  "timestamp": "2026-12-21T17:35:00.701Z",
   "rawResults": [
+    {
+      "performance": 43,
+      "accessibility": 99,
+      "bestPractices": 74,
+      "seo": 92,
+      "timestamp": "2026-12-21T17:34:22.171Z"
+    },
     {
       "performance": 44,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-20T14:04:57.264Z"
+      "timestamp": "2026-12-21T17:34:41.703Z"
     },
     {
-      "performance": 42,
+      "performance": 44,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-20T14:05:16.002Z"
-    },
-    {
-      "performance": 41,
-      "accessibility": 99,
-      "bestPractices": 74,
-      "seo": 92,
-      "timestamp": "2026-12-20T14:05:35.331Z"
+      "timestamp": "2026-12-21T17:35:00.701Z"
     }
   ]
 }
