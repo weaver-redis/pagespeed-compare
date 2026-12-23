@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/downloads/",
   "runs": 3,
-  "performance": 43,
+  "performance": 40,
   "accessibility": 88,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-22T15:38:25.851Z",
+  "timestamp": "2026-12-23T15:36:10.136Z",
   "rawResults": [
     {
-      "performance": 43,
+      "performance": 42,
       "accessibility": 88,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-22T15:37:45.365Z"
+      "timestamp": "2026-12-23T15:35:26.007Z"
     },
     {
-      "performance": 43,
+      "performance": 36,
       "accessibility": 88,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-22T15:38:05.536Z"
+      "timestamp": "2026-12-23T15:35:48.074Z"
     },
     {
-      "performance": 43,
+      "performance": 41,
       "accessibility": 88,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-22T15:38:25.851Z"
+      "timestamp": "2026-12-23T15:36:10.136Z"
     }
   ]
 }
