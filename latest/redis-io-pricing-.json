@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/pricing/",
   "runs": 3,
-  "performance": 45,
+  "performance": 43,
   "accessibility": 96,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-25T15:36:02.393Z",
+  "timestamp": "2026-12-26T14:48:56.641Z",
   "rawResults": [
     {
-      "performance": 46,
+      "performance": 42,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-25T15:35:27.803Z"
+      "timestamp": "2026-12-26T14:48:19.313Z"
     },
     {
-      "performance": 45,
+      "performance": 43,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-25T15:35:45.098Z"
+      "timestamp": "2026-12-26T14:48:37.991Z"
     },
     {
-      "performance": 45,
+      "performance": 43,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-25T15:36:02.393Z"
+      "timestamp": "2026-12-26T14:48:56.641Z"
     }
   ]
 }
