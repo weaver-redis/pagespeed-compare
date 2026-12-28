@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/software/",
   "runs": 3,
-  "performance": 38,
+  "performance": 41,
   "accessibility": 99,
   "bestPractices": 74,
   "seo": 85,
-  "timestamp": "2026-12-27T15:06:05.291Z",
+  "timestamp": "2026-12-28T18:34:58.872Z",
   "rawResults": [
     {
-      "performance": 38,
+      "performance": 39,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-27T15:05:23.073Z"
+      "timestamp": "2026-12-28T18:34:17.438Z"
     },
     {
-      "performance": 38,
+      "performance": 40,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-27T15:05:44.137Z"
+      "timestamp": "2026-12-28T18:34:38.228Z"
     },
     {
-      "performance": 38,
+      "performance": 44,
       "accessibility": 99,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-27T15:06:05.291Z"
+      "timestamp": "2026-12-28T18:34:58.872Z"
     }
   ]
 }
