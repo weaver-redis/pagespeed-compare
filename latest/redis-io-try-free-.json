@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/try-free/",
   "runs": 3,
-  "performance": 57,
+  "performance": 42,
   "accessibility": 100,
   "bestPractices": 74,
   "seo": 92,
-  "timestamp": "2026-12-28T18:32:05.519Z",
+  "timestamp": "2026-12-29T16:13:20.223Z",
   "rawResults": [
     {
-      "performance": 54,
+      "performance": 41,
       "accessibility": 100,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-28T18:31:34.771Z"
+      "timestamp": "2026-12-29T16:12:46.500Z"
     },
     {
-      "performance": 57,
+      "performance": 43,
       "accessibility": 100,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-28T18:31:50.151Z"
+      "timestamp": "2026-12-29T16:13:03.203Z"
     },
     {
-      "performance": 59,
+      "performance": 41,
       "accessibility": 100,
       "bestPractices": 74,
       "seo": 92,
-      "timestamp": "2026-12-28T18:32:05.519Z"
+      "timestamp": "2026-12-29T16:13:20.223Z"
     }
   ]
 }
