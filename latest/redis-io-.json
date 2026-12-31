@@ -1,32 +1,32 @@
 {
   "url": "https://redis.io/",
   "runs": 3,
-  "performance": 38,
+  "performance": 37,
   "accessibility": 96,
   "bestPractices": 74,
   "seo": 85,
-  "timestamp": "2026-12-30T15:45:51.351Z",
+  "timestamp": "2026-12-31T15:58:19.116Z",
   "rawResults": [
     {
-      "performance": 34,
+      "performance": 32,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-30T15:45:10.681Z"
+      "timestamp": "2026-12-31T15:57:33.340Z"
     },
     {
       "performance": 40,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-30T15:45:30.817Z"
+      "timestamp": "2026-12-31T15:57:56.691Z"
     },
     {
       "performance": 40,
       "accessibility": 96,
       "bestPractices": 74,
       "seo": 85,
-      "timestamp": "2026-12-30T15:45:51.351Z"
+      "timestamp": "2026-12-31T15:58:19.116Z"
     }
   ]
 }
